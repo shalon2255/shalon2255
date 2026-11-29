@@ -49,7 +49,7 @@ const stats = [
   [String(activeDays), "active days", "#f0f6fc"],
 ];
 const colW = (width - PAD * 2) / stats.length;
-let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${cal.totalContributions} contributions in the last year, current streak ${current} days, longest streak ${longest} days">`;
+let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${cal.totalContributions} contributions in the last year, current streak ${plural(current, "day")}, longest streak ${plural(longest, "day")}">`;
 svg += `<rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="#0d1117" stroke="#30363d"/>`;
 svg += `<text x="${PAD}" y="38" ${FONT} font-size="15" font-weight="600" fill="#e6edf3">Contribution activity</text>`;
 stats.forEach(([value, label, color], k) => {
