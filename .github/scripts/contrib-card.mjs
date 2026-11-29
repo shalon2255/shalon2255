@@ -1,5 +1,6 @@
 // Draws contrib-card.svg from your GitHub contribution calendar: the same data as the graph on your profile.
 // Runs in GitHub Actions with the built-in GITHUB_TOKEN, so no personal token is needed.
+// Private-repo work is counted too, because "Private contributions" is turned on in the profile's Contribution settings.
 import { readFileSync, writeFileSync } from "node:fs";
 
 const login = process.env.LOGIN;
