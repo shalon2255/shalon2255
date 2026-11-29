@@ -136,15 +136,12 @@ Mahatma Gandhi University, Kerala (2022 – 2025)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shalon2255&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shalon2255&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=shalon2255&theme=tokyonight&hide_border=true" alt="Streak" />
-  <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shalon2255&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="contrib-card.svg" alt="Contribution activity: contributions in the last year, current streak and longest streak" width="100%" />
+  <br/>
+  <sub>Updated automatically every 6 hours from my contribution calendar.</sub>
 </div>
 
 ---
