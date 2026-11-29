@@ -22,11 +22,19 @@ jobs:
         run: node .github/scripts/contrib-card.mjs
         env:
           LOGIN: ${{ github.repository_owner }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Uses your own token if you add a CARD_TOKEN secret (then private work is counted directly);
+          # otherwise the built-in token, which sees what your public profile shows.
+          GITHUB_TOKEN: ${{ secrets.CARD_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Save it if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add contrib-card.svg
-          git diff --cached --quiet || { git commit -m "Update contribution card"; git push; }
+          if ! git diff --quiet -- contrib-card.svg; then
+            # give the image a new address in the README so nobody sees an old cached copy
+            v=$(sha1sum contrib-card.svg | cut -c1-8)
+            sed -i -E "s#contrib-card\.svg(\?v=[0-9a-f]+)?\"#contrib-card.svg?v=$v\"#" README.md
+            git add contrib-card.svg README.md
+            git commit -m "Update contribution card"
+            git push
+          fi
