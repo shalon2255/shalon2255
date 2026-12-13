@@ -139,7 +139,7 @@ Mahatma Gandhi University, Kerala (2022 – 2025)
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img src="contrib-card.svg?v=95d45129" alt="Contribution activity: contributions in the last year, current streak and longest streak" width="100%" />
+  <img src="contrib-card.svg?v=4f5cf369" alt="Contribution activity: contributions in the last year, current streak and longest streak" width="100%" />
   <br/>
   <sub>Updated automatically every 6 hours from my contribution calendar.</sub>
 </div>
